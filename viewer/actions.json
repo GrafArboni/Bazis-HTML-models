@@ -681,6 +681,17 @@
     "visualizer/features/drawings/parts/props.js"
    ]
   },
+  "drawings.blockClipCopy": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/insert.js"
+   ]
+  },
   "drawings.blockCopy": {
    "module": "drawings",
    "kind": "action",
@@ -701,6 +712,18 @@
    ],
    "files": [
     "visualizer/features/drawings/parts/textimg.js"
+   ]
+  },
+  "drawings.blockPaste": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "Вставить",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/markup.html",
+    "visualizer/features/drawings/parts/insert.js"
    ]
   },
   "drawings.buildKit": {
