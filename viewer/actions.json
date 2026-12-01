@@ -770,6 +770,17 @@
     "visualizer/features/drawings/markup.html"
    ]
   },
+  "drawings.detailRectEdit": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/dims.js"
+   ]
+  },
   "drawings.dimSetAddPoint": {
    "module": "drawings",
    "kind": "action",
@@ -1109,6 +1120,39 @@
    ],
    "files": [
     "visualizer/features/drawings/markup.html"
+   ]
+  },
+  "drawings.partMaterialsAll": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/setup.js"
+   ]
+  },
+  "drawings.partMaterialsNone": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/setup.js"
+   ]
+  },
+  "drawings.partMaterialsOnly": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/setup.js"
    ]
   },
   "drawings.partTitleTemplate": {
