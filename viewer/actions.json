@@ -1318,6 +1318,39 @@
     "visualizer/features/drawings/parts/sheets.js"
    ]
   },
+  "drawings.sheetTone": {
+   "module": "drawings",
+   "kind": "setting",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/settings.js"
+   ]
+  },
+  "drawings.sheetToneMenu": {
+   "module": "drawings",
+   "kind": "nav",
+   "label": "Цвет листа",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/markup.html"
+   ]
+  },
+  "drawings.sheetToneOwn": {
+   "module": "drawings",
+   "kind": "setting",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/settings.js"
+   ]
+  },
   "drawings.sheetZonesReset": {
    "module": "drawings",
    "kind": "action",
