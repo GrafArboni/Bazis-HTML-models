@@ -1122,6 +1122,17 @@
     "visualizer/features/drawings/markup.html"
    ]
   },
+  "drawings.partBreak": {
+   "module": "drawings",
+   "kind": "setting",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/props.js"
+   ]
+  },
   "drawings.partMaterialsAll": {
    "module": "drawings",
    "kind": "action",
