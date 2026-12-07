@@ -1133,6 +1133,17 @@
     "visualizer/features/drawings/parts/props.js"
    ]
   },
+  "drawings.partBreakRemove": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/props.js"
+   ]
+  },
   "drawings.partMaterialsAll": {
    "module": "drawings",
    "kind": "action",
