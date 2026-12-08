@@ -1,0 +1,181 @@
+{
+ "schema": 1,
+ "source": "c638d1306e00efe967eb84f1670560fa4c24aa3c3ace6bc1decff82c4aec6ce9",
+ "savedAt": "2026-12-08T21:25:59.714Z",
+ "features": {
+  "section": {
+   "active": false,
+   "axis": "y",
+   "position": 1199.392761108057,
+   "reversed": false,
+   "showPlane": true,
+   "chosen": false,
+   "normal": [
+    0,
+    1,
+    0
+   ]
+  },
+  "section_views": null,
+  "line_width": 1,
+  "display_modes": {
+   "mode": "solid"
+  },
+  "finish": "texture",
+  "dimension_actions": {
+   "colors": []
+  },
+  "materials": [],
+  "texture_fit": {
+   "schema": 2,
+   "modes": {}
+  },
+  "material_labels": {
+   "enabled": false,
+   "changedAt": null
+  },
+  "notes": {
+   "enabled": true,
+   "notes": []
+  },
+  "hardware_mono": false,
+  "hardware_types": {
+   "on": true,
+   "focus": null
+  },
+  "visibility": {
+   "hidden": [],
+   "objectMode": true
+  },
+  "tree_folders": {
+   "layersOff": []
+  },
+  "facades": {
+   "hidden": false,
+   "marks": []
+  },
+  "multi_select": {
+   "multi": false
+  },
+  "panel_hardware": {
+   "active": false,
+   "selectedPanelId": null
+  },
+  "opening": {
+   "doors": false,
+   "drawers": false,
+   "single": []
+  },
+  "assembler": {
+   "active": false,
+   "exploded": false,
+   "separation": 250,
+   "unitId": null,
+   "partDimensionsEnabled": false,
+   "labelPosition": true,
+   "labelName": null,
+   "labelFontSize": 11,
+   "positionsThrough": false,
+   "links": true,
+   "partHardware": true,
+   "unitThrough": {},
+   "hiddenUnits": [],
+   "userUnits": []
+  },
+  "hardware_catalog": {
+   "expanded": false
+  },
+  "ar": {},
+  "walk": {
+   "height": 1650
+  },
+  "render_mode": {
+   "on": false,
+   "level": "basic",
+   "light": 1,
+   "exposure": 1,
+   "background": "light",
+   "color": "#e9edf0",
+   "floor": true
+  },
+  "auto_dimensions": {
+   "enabled": false,
+   "modules": true,
+   "depth": false,
+   "legs": true,
+   "individual": false,
+   "countertops": true,
+   "clearance": true,
+   "shelves": false,
+   "excluded": []
+  },
+  "drawings": null
+ },
+ "controls": {
+  "panels": true,
+  "profiles": true,
+  "edges": true,
+  "textures": true,
+  "imports": true,
+  "hardware": true,
+  "holes": true,
+  "lines": true,
+  "overlay": false,
+  "opacity": "100",
+  "nativeDimensions": true,
+  "manualDimensions": true,
+  "githubTokenRemember": true,
+  "sectionPosition": "1199.38398116009",
+  "sectionReverse": false,
+  "sectionViewsMarks": true,
+  "lineWidth": "1",
+  "notesShow": true,
+  "noteEditorClaim": false,
+  "noteEditorMany": false,
+  "noteEditorSphere": false,
+  "noteEditorWindow": false,
+  "noteEditorWindowReverse": false,
+  "noteEditorIsolate": false,
+  "noteEditorDisplay": false,
+  "noteEditorDiameter": "60",
+  "noteEditorWindowDepth": "50",
+  "assemblerSeparation": "250",
+  "assemblerLabelPosition": true,
+  "assemblerLabelName": true,
+  "assemblerLabelFontSize": "11",
+  "assemblerLabelsThrough": false,
+  "assemblerLinks": true,
+  "assemblerPartHardwareEnabled": true,
+  "renderModeLight": "1",
+  "renderModeExposure": "1",
+  "renderModeFloor": true,
+  "autoDimensionsEnabled": false,
+  "usageEnabled": true,
+  "guideIntroOnly": false
+ },
+ "layers": [
+  true
+ ],
+ "layersByName": {
+  "Вспомогательные контуры": true
+ },
+ "camera": {
+  "position": [
+   4942.878834141517,
+   7346.140021642772,
+   14765.144958673232
+  ],
+  "target": [
+   1268.2464709854123,
+   1199.4587706996715,
+   -732.8519999401686
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "orthographic": false
+ },
+ "dimensions": []
+}
