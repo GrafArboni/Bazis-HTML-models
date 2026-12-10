@@ -1057,6 +1057,17 @@
     "visualizer/features/drawings/parts/textimg.js"
    ]
   },
+  "drawings.leadersDone": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/dimension_properties.js"
+   ]
+  },
   "drawings.logo": {
    "module": "drawings",
    "kind": "action",
@@ -1143,6 +1154,17 @@
    ],
    "files": [
     "visualizer/features/drawings/parts/props.js"
+   ]
+  },
+  "drawings.noteStyleReset": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/annotation_properties.js"
    ]
   },
   "drawings.open": {
@@ -1550,6 +1572,28 @@
     "visualizer/features/drawings/parts/props_fields.js"
    ]
   },
+  "drawings.snapKind": {
+   "module": "drawings",
+   "kind": "setting",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/pick.js"
+   ]
+  },
+  "drawings.snapsOn": {
+   "module": "drawings",
+   "kind": "setting",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/pick.js"
+   ]
+  },
   "drawings.specRelayout": {
    "module": "drawings",
    "kind": "action",
@@ -1592,6 +1636,28 @@
    ],
    "files": [
     "visualizer/features/drawings/parts/props_fields.js"
+   ]
+  },
+  "drawings.tableColumnsInherit": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/tables.js"
+   ]
+  },
+  "drawings.tableTextInherit": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/tables.js"
    ]
   },
   "drawings.templateDeleteCancel": {
@@ -1892,6 +1958,17 @@
     "visualizer/features/drawings/markup.html"
    ]
   },
+  "drawings.toViewProps": {
+   "module": "drawings",
+   "kind": "nav",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/props.js"
+   ]
+  },
   "drawings.undo": {
    "module": "drawings",
    "kind": "action",
@@ -1901,6 +1978,17 @@
    ],
    "files": [
     "visualizer/features/drawings/markup.html"
+   ]
+  },
+  "drawings.viewCropFrame": {
+   "module": "drawings",
+   "kind": "setting",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/views.js"
    ]
   },
   "drawings.viewScaleAuto": {
