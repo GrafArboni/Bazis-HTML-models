@@ -1451,6 +1451,28 @@
     "visualizer/features/drawings/parts/sheets.js"
    ]
   },
+  "drawings.sheetExclude": {
+   "module": "drawings",
+   "kind": "nav",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/props.js"
+   ]
+  },
+  "drawings.sheetExcludeRule": {
+   "module": "drawings",
+   "kind": "setting",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/exclude.js"
+   ]
+  },
   "drawings.sheetRelayout": {
    "module": "drawings",
    "kind": "action",
