@@ -568,7 +568,7 @@
     "click"
    ],
    "files": [
-    "visualizer/features/drawings/parts/dims.js"
+    "visualizer/features/drawings/parts/annotation_properties.js"
    ]
   },
   "drawings.addLinear": {
@@ -729,7 +729,7 @@
   "drawings.buildKit": {
    "module": "drawings",
    "kind": "action",
-   "label": "Собрать комплект",
+   "label": "Пересоздать листы по модели…",
    "via": [
     "click"
    ],
@@ -745,6 +745,7 @@
     "click"
    ],
    "files": [
+    "visualizer/features/drawings/parts/toolbar.js",
     "visualizer/features/drawings/parts/tplmode.js"
    ]
   },
@@ -770,6 +771,28 @@
     "visualizer/features/drawings/markup.html"
    ]
   },
+  "drawings.configureDone": {
+   "module": "drawings",
+   "kind": "nav",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/toolbar.js"
+   ]
+  },
+  "drawings.configureToolbar": {
+   "module": "drawings",
+   "kind": "nav",
+   "label": "Настроить панель",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/markup.html"
+   ]
+  },
   "drawings.detailRectEdit": {
    "module": "drawings",
    "kind": "action",
@@ -778,10 +801,21 @@
     "click"
    ],
    "files": [
-    "visualizer/features/drawings/parts/dims.js"
+    "visualizer/features/drawings/parts/annotation_properties.js"
    ]
   },
   "drawings.dimSetAddPoint": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/dim_sets.js"
+   ]
+  },
+  "drawings.dimSetAuto": {
    "module": "drawings",
    "kind": "action",
    "label": "",
@@ -839,7 +873,7 @@
   "drawings.exclude": {
    "module": "drawings",
    "kind": "nav",
-   "label": "Исключения",
+   "label": "Исключения для всех моделей…",
    "via": [
     "click"
    ],
@@ -1097,7 +1131,7 @@
     "click"
    ],
    "files": [
-    "visualizer/features/drawings/parts/dims.js"
+    "visualizer/features/drawings/parts/dimension_properties.js"
    ]
   },
   "drawings.notchDimsRestore": {
@@ -1120,6 +1154,50 @@
    ],
    "files": [
     "visualizer/features/drawings/markup.html"
+   ]
+  },
+  "drawings.panelFloat": {
+   "module": "drawings",
+   "kind": "setting",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/toolbar.js"
+   ]
+  },
+  "drawings.panelMove": {
+   "module": "drawings",
+   "kind": "setting",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/toolbar.js"
+   ]
+  },
+  "drawings.panelNewRow": {
+   "module": "drawings",
+   "kind": "setting",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/toolbar.js"
+   ]
+  },
+  "drawings.panelShare": {
+   "module": "drawings",
+   "kind": "setting",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/toolbar.js"
    ]
   },
   "drawings.partBreak": {
@@ -1219,6 +1297,17 @@
     "visualizer/features/drawings/parts/pick.js"
    ]
   },
+  "drawings.pinTool": {
+   "module": "drawings",
+   "kind": "setting",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/toolbar.js"
+   ]
+  },
   "drawings.portraitDefault": {
    "module": "drawings",
    "kind": "action",
@@ -1296,6 +1385,28 @@
     "visualizer/features/drawings/markup.html"
    ]
   },
+  "drawings.setupJump": {
+   "module": "drawings",
+   "kind": "nav",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/toolbar.js"
+   ]
+  },
+  "drawings.setupPage": {
+   "module": "drawings",
+   "kind": "nav",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/toolbar.js"
+   ]
+  },
   "drawings.setupTab": {
    "module": "drawings",
    "kind": "nav",
@@ -1338,6 +1449,17 @@
    ],
    "files": [
     "visualizer/features/drawings/parts/sheets.js"
+   ]
+  },
+  "drawings.sheetSettings": {
+   "module": "drawings",
+   "kind": "nav",
+   "label": "Параметры листов",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/markup.html"
    ]
   },
   "drawings.sheetTone": {
@@ -1763,83 +1885,6 @@
    "module": "drawings",
    "kind": "setting",
    "label": "Тонкие линии",
-   "via": [
-    "click"
-   ],
-   "files": [
-    "visualizer/features/drawings/markup.html"
-   ]
-  },
-  "drawings.tplHardware": {
-   "module": "drawings",
-   "kind": "nav",
-   "label": "Фурнитура",
-   "via": [
-    "click"
-   ],
-   "files": [
-    "visualizer/features/drawings/markup.html"
-   ]
-  },
-  "drawings.tplLinear": {
-   "module": "drawings",
-   "kind": "nav",
-   "label": "Погонаж",
-   "via": [
-    "click"
-   ],
-   "files": [
-    "visualizer/features/drawings/markup.html"
-   ]
-  },
-  "drawings.tplMaterials": {
-   "module": "drawings",
-   "kind": "nav",
-   "label": "Материалы",
-   "via": [
-    "click"
-   ],
-   "files": [
-    "visualizer/features/drawings/markup.html"
-   ]
-  },
-  "drawings.tplParts": {
-   "module": "drawings",
-   "kind": "nav",
-   "label": "Спецификация",
-   "via": [
-    "click"
-   ],
-   "files": [
-    "visualizer/features/drawings/markup.html"
-   ]
-  },
-  "drawings.tplStamp": {
-   "module": "drawings",
-   "kind": "nav",
-   "label": "Рамка",
-   "via": [
-    "click"
-   ],
-   "files": [
-    "visualizer/features/drawings/markup.html"
-   ]
-  },
-  "drawings.tplTitle": {
-   "module": "drawings",
-   "kind": "nav",
-   "label": "Титул",
-   "via": [
-    "click"
-   ],
-   "files": [
-    "visualizer/features/drawings/markup.html"
-   ]
-  },
-  "drawings.tplUnit": {
-   "module": "drawings",
-   "kind": "nav",
-   "label": "Лист единицы",
    "via": [
     "click"
    ],
