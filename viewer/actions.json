@@ -276,6 +276,17 @@
     "visualizer/features/assembler/adapter.js"
    ]
   },
+  "assembler.positions": {
+   "module": "assembler",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/assembler/adapter.js"
+   ]
+  },
   "assembler.separation": {
    "module": "assembler",
    "kind": "setting",
@@ -442,7 +453,7 @@
   "display.opacity": {
    "module": "template",
    "kind": "setting",
-   "label": "Прозрачность панелей",
+   "label": "Непрозрачность панелей",
    "via": [
     "click"
    ],
@@ -2513,39 +2524,6 @@
    "module": "label_style",
    "kind": "setting",
    "label": "Поправка размера текста размеров, процентов",
-   "via": [
-    "click"
-   ],
-   "files": [
-    "visualizer/features/label_style/markup.html"
-   ]
-  },
-  "labelStyle.endsArrows": {
-   "module": "label_style",
-   "kind": "setting",
-   "label": "Стрелки",
-   "via": [
-    "click"
-   ],
-   "files": [
-    "visualizer/features/label_style/markup.html"
-   ]
-  },
-  "labelStyle.endsDots": {
-   "module": "label_style",
-   "kind": "setting",
-   "label": "Точки",
-   "via": [
-    "click"
-   ],
-   "files": [
-    "visualizer/features/label_style/markup.html"
-   ]
-  },
-  "labelStyle.endsTicks": {
-   "module": "label_style",
-   "kind": "setting",
-   "label": "Засечки",
    "via": [
     "click"
    ],
