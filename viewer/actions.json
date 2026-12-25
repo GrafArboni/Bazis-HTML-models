@@ -527,6 +527,39 @@
     "visualizer/features/display_modes/markup.html"
    ]
   },
+  "docs.add": {
+   "module": "docs",
+   "kind": "action",
+   "label": "Добавить файлы",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/docs/markup.html"
+   ]
+  },
+  "docs.newFolder": {
+   "module": "docs",
+   "kind": "action",
+   "label": "Новая папка",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/docs/markup.html"
+   ]
+  },
+  "docs.open": {
+   "module": "docs",
+   "kind": "nav",
+   "label": "Документация",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/docs/adapter.js"
+   ]
+  },
   "drawings.addExplode": {
    "module": "drawings",
    "kind": "action",
