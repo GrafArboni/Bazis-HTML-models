@@ -2948,6 +2948,50 @@
     "visualizer/features/panel_hardware/markup.html"
    ]
   },
+  "part.back": {
+   "module": "part_link",
+   "kind": "action",
+   "label": "Вернуться в чертежи",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/part_link/markup.html"
+   ]
+  },
+  "part.model": {
+   "module": "part_link",
+   "kind": "action",
+   "label": "Общий вид",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/part_link/markup.html"
+   ]
+  },
+  "part.near": {
+   "module": "part_link",
+   "kind": "action",
+   "label": "Деталь с примыкающими",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/part_link/markup.html"
+   ]
+  },
+  "part.zoom": {
+   "module": "part_link",
+   "kind": "action",
+   "label": "Увеличить",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/part_link/markup.html"
+   ]
+  },
   "projection.parallel": {
    "module": "projection",
    "kind": "setting",
