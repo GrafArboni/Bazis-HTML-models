@@ -1013,17 +1013,6 @@
     "visualizer/features/drawings/parts/textimg.js"
    ]
   },
-  "drawings.imageFromKit": {
-   "module": "drawings",
-   "kind": "action",
-   "label": "",
-   "via": [
-    "click"
-   ],
-   "files": [
-    "visualizer/features/drawings/parts/textimg.js"
-   ]
-  },
   "drawings.keyEnter": {
    "module": "drawings",
    "kind": "action",
