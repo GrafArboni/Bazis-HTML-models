@@ -651,7 +651,7 @@
   "drawings.addSheet": {
    "module": "drawings",
    "kind": "action",
-   "label": "Лист",
+   "label": "Добавить лист",
    "via": [
     "click"
    ],
@@ -1396,6 +1396,17 @@
     "visualizer/features/drawings/markup.html"
    ]
   },
+  "drawings.profilesRestore": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/props.js"
+   ]
+  },
   "drawings.redo": {
    "module": "drawings",
    "kind": "action",
@@ -1427,6 +1438,17 @@
    ],
    "files": [
     "visualizer/features/drawings/parts/textimg.js"
+   ]
+  },
+  "drawings.savePdf": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "Сохранить PDF",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/markup.html"
    ]
   },
   "drawings.sectionTemplate": {
@@ -1495,6 +1517,28 @@
     "visualizer/features/drawings/parts/sheets.js"
    ]
   },
+  "drawings.sheetDelete": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "Удалить лист",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/markup.html"
+   ]
+  },
+  "drawings.sheetDown": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "Лист ниже",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/markup.html"
+   ]
+  },
   "drawings.sheetExclude": {
    "module": "drawings",
    "kind": "nav",
@@ -1515,6 +1559,28 @@
    ],
    "files": [
     "visualizer/features/drawings/parts/exclude.js"
+   ]
+  },
+  "drawings.sheetPdf": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/sheets.js"
+   ]
+  },
+  "drawings.sheetPrint": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/sheets.js"
    ]
   },
   "drawings.sheetRelayout": {
@@ -1581,6 +1647,28 @@
    ],
    "files": [
     "visualizer/features/drawings/parts/settings.js"
+   ]
+  },
+  "drawings.sheetTurn": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "Повернуть лист",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/markup.html"
+   ]
+  },
+  "drawings.sheetUp": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "Лист выше",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/markup.html"
    ]
   },
   "drawings.sheetZonesReset": {
@@ -1713,6 +1801,50 @@
    ],
    "files": [
     "visualizer/features/drawings/parts/tables.js"
+   ]
+  },
+  "drawings.tableNoteHide": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/props.js"
+   ]
+  },
+  "drawings.tableNoteShow": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/props.js"
+   ]
+  },
+  "drawings.tableNotes": {
+   "module": "drawings",
+   "kind": "nav",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/props.js"
+   ]
+  },
+  "drawings.tableNotesBack": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/props.js"
    ]
   },
   "drawings.tableTextInherit": {
@@ -1969,6 +2101,17 @@
     "visualizer/features/drawings/parts/textimg.js"
    ]
   },
+  "drawings.textLeaderOff": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/textimg.js"
+   ]
+  },
   "drawings.textSizeDown": {
    "module": "drawings",
    "kind": "action",
@@ -2088,6 +2231,17 @@
    ],
    "files": [
     "visualizer/features/drawings/parts/props_fields.js"
+   ]
+  },
+  "drawings.viewToTemplate": {
+   "module": "drawings",
+   "kind": "action",
+   "label": "",
+   "via": [
+    "click"
+   ],
+   "files": [
+    "visualizer/features/drawings/parts/props.js"
    ]
   },
   "drawings.viewTurn": {
